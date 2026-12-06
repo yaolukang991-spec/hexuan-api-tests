@@ -1,0 +1,17 @@
+allure_python_commons
+clickhouse_sqlalchemy
+Flask
+jsonpath
+pandas
+paramiko
+pymongo
+PyMySQL
+PyQt5
+pytest==8.3.5
+PyYAML
+redis
+requests
+SQLAlchemy
+urllib3
+faker
+allure-pytest==2.16.2

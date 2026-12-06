@@ -1,0 +1,34 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Local settings and runtime authentication data
+.env
+.env.*
+conf/config.ini
+extract.yaml
+
+# Runtime output
+logs/*
+!logs/.gitkeep
+report/*
+!report/temp/
+report/temp/*
+!report/temp/.gitkeep
+*.log
+
+# Downloaded binaries and archives
+*.exe
+*.dll
+*.pyd
+*.zip
+*.rar

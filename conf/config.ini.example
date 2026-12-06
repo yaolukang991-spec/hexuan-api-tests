@@ -1,0 +1,52 @@
+# Copy to config.ini before running. Fill optional services only when used.
+[api_envi]
+host = http://127.0.0.1:8787
+
+[MYSQL]
+host = 127.0.0.1
+port = 3306
+username = CHANGE_ME
+password = CHANGE_ME
+database = example_db
+
+[REDIS]
+host = 127.0.0.1
+port = 6379
+username = CHANGE_ME
+password = CHANGE_ME
+db = 0
+
+[CLICKHOUSE]
+host = 127.0.0.1
+port = 9000
+username = CHANGE_ME
+password = CHANGE_ME
+timeout = 10
+db = example_db
+
+[MongoDB]
+host = 127.0.0.1
+port = 27017
+username = CHANGE_ME
+password = CHANGE_ME
+database = example_db
+
+[EMAIL]
+host = 127.0.0.1
+port = 25
+user = CHANGE_ME
+passwd = CHANGE_ME
+addressee = CHANGE_ME
+subject = CHANGE_ME
+
+[SSH]
+host = 127.0.0.1
+port = 22
+username = CHANGE_ME
+password = CHANGE_ME
+timeout = 10
+command = echo example
+
+[REPORT_TYPE]
+type = allure
+
